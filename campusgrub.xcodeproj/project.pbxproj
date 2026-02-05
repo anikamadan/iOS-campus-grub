@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5380E1682DB9D1A80095BE7F /* MapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5380E1672DB9D1A20095BE7F /* MapViewModel.swift */; };
+		53B18ABB2DB923FD002F89C8 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53B18ABA2DB923D0002F89C8 /* LocationManager.swift */; };
+		76C23E6E2DB6A67500295701 /* campusgrubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E6B2DB6A67500295701 /* campusgrubApp.swift */; };
+		76C23E702DB6A67500295701 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76C23E682DB6A67500295701 /* Preview Assets.xcassets */; };
+		76C23E712DB6A67500295701 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76C23E6A2DB6A67500295701 /* Assets.xcassets */; };
+		76C23E792DB6A6E900295701 /* locations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E782DB6A6E800295701 /* locations.swift */; };
+		76C23E7D2DB6A7D700295701 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E7C2DB6A7D700295701 /* HomeView.swift */; };
+		76C23E7F2DB6A8AD00295701 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E7E2DB6A8AD00295701 /* MapView.swift */; };
+		76C23E812DB6A8B800295701 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E802DB6A8B800295701 /* FavoritesView.swift */; };
+		76C23E832DB6A8F100295701 /* BrowseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E822DB6A8F100295701 /* BrowseView.swift */; };
+		76C23E882DB6B77500295701 /* FoodTruckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E872DB6B77500295701 /* FoodTruckView.swift */; };
+		76C23E8A2DB6D7D200295701 /* FoodTruck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E892DB6D7CF00295701 /* FoodTruck.swift */; };
+		76C23E8E2DB6DE3D00295701 /* CuisineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E8D2DB6DE3D00295701 /* CuisineView.swift */; };
+		76C23E902DB6E7A100295701 /* CuisineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E8F2DB6E79A00295701 /* CuisineViewModel.swift */; };
+		76C23E922DB6FBD600295701 /* FavoriteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E912DB6FBCF00295701 /* FavoriteViewModel.swift */; };
+		76C23E962DB7303900295701 /* food.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E952DB7303300295701 /* food.swift */; };
+		76C23E9A2DB731E400295701 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E992DB731E400295701 /* MenuView.swift */; };
+		76C23E9C2DB7462A00295701 /* FoodTypeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C23E9B2DB745E700295701 /* FoodTypeViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5380E1672DB9D1A20095BE7F /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
+		53B18ABA2DB923D0002F89C8 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		53B18ABE2DB9366F002F89C8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		76C23E4E2DB6A3EF00295701 /* campusgrub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = campusgrub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76C23E682DB6A67500295701 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		76C23E6A2DB6A67500295701 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		76C23E6B2DB6A67500295701 /* campusgrubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = campusgrubApp.swift; sourceTree = "<group>"; };
+		76C23E782DB6A6E800295701 /* locations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = locations.swift; sourceTree = "<group>"; };
+		76C23E7C2DB6A7D700295701 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		76C23E7E2DB6A8AD00295701 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		76C23E802DB6A8B800295701 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		76C23E822DB6A8F100295701 /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		76C23E872DB6B77500295701 /* FoodTruckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodTruckView.swift; sourceTree = "<group>"; };
+		76C23E892DB6D7CF00295701 /* FoodTruck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodTruck.swift; sourceTree = "<group>"; };
+		76C23E8D2DB6DE3D00295701 /* CuisineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuisineView.swift; sourceTree = "<group>"; };
+		76C23E8F2DB6E79A00295701 /* CuisineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuisineViewModel.swift; sourceTree = "<group>"; };
+		76C23E912DB6FBCF00295701 /* FavoriteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteViewModel.swift; sourceTree = "<group>"; };
+		76C23E952DB7303300295701 /* food.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = food.swift; sourceTree = "<group>"; };
+		76C23E992DB731E400295701 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		76C23E9B2DB745E700295701 /* FoodTypeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodTypeViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		76C23E4B2DB6A3EF00295701 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		76C23E452DB6A3EF00295701 = {
+			isa = PBXGroup;
+			children = (
+				76C23E6D2DB6A67500295701 /* campusgrub */,
+				76C23E4F2DB6A3EF00295701 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		76C23E4F2DB6A3EF00295701 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E4E2DB6A3EF00295701 /* campusgrub.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		76C23E692DB6A67500295701 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E682DB6A67500295701 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		76C23E6D2DB6A67500295701 /* campusgrub */ = {
+			isa = PBXGroup;
+			children = (
+				53B18ABE2DB9366F002F89C8 /* Info.plist */,
+				76C23E752DB6A69D00295701 /* Views */,
+				76C23E742DB6A69800295701 /* Models */,
+				76C23E732DB6A68E00295701 /* ViewModels */,
+				76C23E692DB6A67500295701 /* Preview Content */,
+				76C23E6A2DB6A67500295701 /* Assets.xcassets */,
+				76C23E6B2DB6A67500295701 /* campusgrubApp.swift */,
+			);
+			path = campusgrub;
+			sourceTree = "<group>";
+		};
+		76C23E732DB6A68E00295701 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5380E1672DB9D1A20095BE7F /* MapViewModel.swift */,
+				76C23E9B2DB745E700295701 /* FoodTypeViewModel.swift */,
+				76C23E912DB6FBCF00295701 /* FavoriteViewModel.swift */,
+				76C23E8F2DB6E79A00295701 /* CuisineViewModel.swift */,
+				53B18ABA2DB923D0002F89C8 /* LocationManager.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		76C23E742DB6A69800295701 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E952DB7303300295701 /* food.swift */,
+				76C23E892DB6D7CF00295701 /* FoodTruck.swift */,
+				76C23E782DB6A6E800295701 /* locations.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		76C23E752DB6A69D00295701 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E862DB6B75F00295701 /* Favorites */,
+				76C23E852DB6B75500295701 /* Trucks */,
+				76C23E842DB6B70900295701 /* Map */,
+				76C23E7C2DB6A7D700295701 /* HomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		76C23E842DB6B70900295701 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E7E2DB6A8AD00295701 /* MapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		76C23E852DB6B75500295701 /* Trucks */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E822DB6A8F100295701 /* BrowseView.swift */,
+				76C23E872DB6B77500295701 /* FoodTruckView.swift */,
+				76C23E8D2DB6DE3D00295701 /* CuisineView.swift */,
+				76C23E992DB731E400295701 /* MenuView.swift */,
+			);
+			path = Trucks;
+			sourceTree = "<group>";
+		};
+		76C23E862DB6B75F00295701 /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				76C23E802DB6A8B800295701 /* FavoritesView.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		76C23E4D2DB6A3EF00295701 /* campusgrub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76C23E5C2DB6A3F000295701 /* Build configuration list for PBXNativeTarget "campusgrub" */;
+			buildPhases = (
+				76C23E4A2DB6A3EF00295701 /* Sources */,
+				76C23E4B2DB6A3EF00295701 /* Frameworks */,
+				76C23E4C2DB6A3EF00295701 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = campusgrub;
+			packageProductDependencies = (
+			);
+			productName = campusgrub;
+			productReference = 76C23E4E2DB6A3EF00295701 /* campusgrub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		76C23E462DB6A3EF00295701 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					76C23E4D2DB6A3EF00295701 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 76C23E492DB6A3EF00295701 /* Build configuration list for PBXProject "campusgrub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 76C23E452DB6A3EF00295701;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 76C23E4F2DB6A3EF00295701 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				76C23E4D2DB6A3EF00295701 /* campusgrub */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76C23E4C2DB6A3EF00295701 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76C23E702DB6A67500295701 /* Preview Assets.xcassets in Resources */,
+				76C23E712DB6A67500295701 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		76C23E4A2DB6A3EF00295701 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76C23E6E2DB6A67500295701 /* campusgrubApp.swift in Sources */,
+				76C23E882DB6B77500295701 /* FoodTruckView.swift in Sources */,
+				53B18ABB2DB923FD002F89C8 /* LocationManager.swift in Sources */,
+				76C23E832DB6A8F100295701 /* BrowseView.swift in Sources */,
+				76C23E8A2DB6D7D200295701 /* FoodTruck.swift in Sources */,
+				76C23E812DB6A8B800295701 /* FavoritesView.swift in Sources */,
+				76C23E962DB7303900295701 /* food.swift in Sources */,
+				5380E1682DB9D1A80095BE7F /* MapViewModel.swift in Sources */,
+				76C23E7F2DB6A8AD00295701 /* MapView.swift in Sources */,
+				76C23E9A2DB731E400295701 /* MenuView.swift in Sources */,
+				76C23E792DB6A6E900295701 /* locations.swift in Sources */,
+				76C23E7D2DB6A7D700295701 /* HomeView.swift in Sources */,
+				76C23E8E2DB6DE3D00295701 /* CuisineView.swift in Sources */,
+				76C23E902DB6E7A100295701 /* CuisineViewModel.swift in Sources */,
+				76C23E9C2DB7462A00295701 /* FoodTypeViewModel.swift in Sources */,
+				76C23E922DB6FBD600295701 /* FavoriteViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		76C23E5A2DB6A3F000295701 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		76C23E5B2DB6A3F000295701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		76C23E5D2DB6A3F000295701 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"campusgrub/Preview Content\"";
+				DEVELOPMENT_TEAM = H7G5X6PQG3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = campusgrub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CampusGrub;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to find the distance between you and surrounding food trucks.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = demo.campusgrub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		76C23E5E2DB6A3F000295701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"campusgrub/Preview Content\"";
+				DEVELOPMENT_TEAM = H7G5X6PQG3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = campusgrub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CampusGrub;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to find the distance between you and surrounding food trucks.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = demo.campusgrub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		76C23E492DB6A3EF00295701 /* Build configuration list for PBXProject "campusgrub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76C23E5A2DB6A3F000295701 /* Debug */,
+				76C23E5B2DB6A3F000295701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		76C23E5C2DB6A3F000295701 /* Build configuration list for PBXNativeTarget "campusgrub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76C23E5D2DB6A3F000295701 /* Debug */,
+				76C23E5E2DB6A3F000295701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 76C23E462DB6A3EF00295701 /* Project object */;
+}
